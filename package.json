@@ -1,0 +1,30 @@
+{
+  "name": "suara-warung-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "api": "tsx server/mastra-api.ts",
+    "convex:dev": "convex dev",
+    "convex:deploy": "convex deploy --yes"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@sentry/browser": "latest",
+    "convex": "latest",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
